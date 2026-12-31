@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varisha Cooking | Homemade Flavors & Recipes</title>
+  <!-- Google Fonts for Elegant Typography -->
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">Varisha <span>Cooking</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#recipes">Recipes</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#newsletter" class="btn-nav">Subscribe</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="tagline">Authentic • Wholesome • Delicious</span>
+      <h1>Bring Joy to Your Kitchen with <span>Varisha Cooking</span></h1>
+      <p>Discover step-by-step homemade recipes, rich spices, and sweet treats crafted with love for every occasion.</p>
+      <a href="#recipes" class="btn-primary">Explore Recipes</a>
+    </div>
+  </section>
+
+  <!-- Recipes Section -->
+  <section id="recipes" class="recipes-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Signature Recipes</h2>
+        <p>Filter by category or search for your favorite dish</p>
+      </div>
+
+      <!-- Search & Filter Controls -->
+      <div class="controls">
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-category="all">All</button>
+          <button class="filter-btn" data-category="breakfast">Breakfast</button>
+          <button class="filter-btn" data-category="main">Main Course</button>
+          <button class="filter-btn" data-category="dessert">Desserts</button>
+        </div>
+        <input type="text" id="searchInput" placeholder="Search recipes (e.g., Paneer, Pasta)...">
+      </div>
+
+      <!-- Recipe Grid (Populated via JavaScript) -->
+      <div class="recipe-grid" id="recipeGrid"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="container about-container">
+      <div class="about-image">
+        <img src="https://unsplash.com" alt="Varisha Kitchen">
+      </div>
+      <div class="about-text">
+        <span class="tagline">Our Story</span>
+        <h2>Cooking Made Simple & Soulful</h2>
+        <p>Welcome to <strong>Varisha Cooking</strong>! What started as a passion for sharing family recipes has grown into a warm space for food lovers everywhere. Every recipe is tested in a home kitchen using accessible ingredients so you can cook with confidence.</p>
+        <div class="stats">
+          <div class="stat-item">
+            <h3>150+</h3>
+            <p>Tested Recipes</p>
+          </div>
+          <div class="stat-item">
+            <h3>30 Min</h3>
+            <p>Quick Meals</p>
+          </div>
+          <div class="stat-item">
+            <h3>100%</h3>
+            <p>Homemade Love</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter / Footer -->
+  <footer id="newsletter" class="footer">
+    <div class="container footer-content">
+      <h2>Get Fresh Recipes Weekly</h2>
+      <p>Join the Varisha Cooking community and never miss a delicious meal idea.</p>
+      <form id="subscribeForm" class="subscribe-form">
+        <input type="email" id="emailInput" placeholder="Enter your email address" required>
+        <button type="submit" class="btn-primary">Join Now</button>
+      </form>
+      <p id="formMessage" class="form-message"></p>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Varisha Cooking. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Recipe Details Modal -->
+  <div id="recipeModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <img id="modalImg" src="" alt="Recipe Image">
+      <div class="modal-body">
+        <span id="modalCategory" class="badge"></span>
+        <h2 id="modalTitle"></h2>
+        <div class="modal-meta">
+          <span id="modalTime"></span>
+          <span id="modalDifficulty"></span>
+        </div>
+        <h4>Ingredients</h4>
+        <ul id="modalIngredients"></ul>
+        <h4>Instructions</h4>
+        <p id="modalInstructions"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
